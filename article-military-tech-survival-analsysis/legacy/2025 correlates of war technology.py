@@ -72,7 +72,7 @@ def label_us_time_bin(row):
 
 
 def notebook_step_002() -> None:
-    pd.read_csv("/content/Technology_Usage_Spells.csv")
+    pd.read_csv("data/Technology_Usage_Spells.csv")
 
 
 def initialize_the_kaplan_meier_fitter() -> None:
@@ -144,7 +144,7 @@ def split_groups() -> None:
 
 
 def define_country_groups_by_ccode() -> None:
-    spell_df = pd.read_csv("/content/Technology_Usage_Spells.csv")
+    spell_df = pd.read_csv("data/Technology_Usage_Spells.csv")
     nato_ccodes = [
         2,
         20,

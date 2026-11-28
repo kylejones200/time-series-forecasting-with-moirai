@@ -6,7 +6,7 @@ from lifelines import KaplanMeierFitter
 
 
 def define_country_groups_by_ccode() -> None:
-    spell_df = pd.read_csv("/content/Technology_Usage_Spells.csv")
+    spell_df = pd.read_csv("data/Technology_Usage_Spells.csv")
     nato_ccodes = [
         2,
         20,
