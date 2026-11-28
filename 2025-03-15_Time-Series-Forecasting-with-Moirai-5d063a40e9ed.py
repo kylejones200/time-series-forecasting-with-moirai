@@ -4,10 +4,11 @@ from pathlib import Path
 import matplotlib.pyplot as plt
 import numpy as np
 import pandas as pd
-import signalplot
 from data_io import read_csv
 from gluonts.dataset.common import ListDataset
 from uni2ts.model.moirai import MoiraiForecast, MoiraiModule
+
+plt.style.use(Path(__file__).with_name("article.mplstyle"))
 
 
 @dataclass
@@ -112,7 +113,7 @@ def main() -> None:
             color="#000000",
         )
         ax.set_title("EIA Net Generation — Moirai forecast Jan-Aug 2025")
-        signalplot.save("eia_moirai_last_fold.png")
+        plt.savefig("eia_moirai_last_fold.png")
 
 
 if __name__ == "__main__":
